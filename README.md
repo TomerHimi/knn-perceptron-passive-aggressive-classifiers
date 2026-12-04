@@ -1,4 +1,4 @@
-# KNN, Perceptron & Passive-Aggressive Classification
+# KNN, Perceptron & Passive-Aggressive Classifiers
 
 ## Overview
 
