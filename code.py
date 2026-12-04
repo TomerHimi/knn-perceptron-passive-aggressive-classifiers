@@ -47,10 +47,8 @@ def train_knn(training_data, label_data, test_data):
     predict_labels = []  
     for x_test in test_data:
         distances = np.sqrt(np.sum((training_data - x_test) ** 2, axis = 1))
-        nearest_indices = np.argsort(distances)[:k]
-        nearest_labels = label_data[nearest_indices]
-        predicted_label = np.bincount(nearest_labels).argmax()
-        predict_labels.append(predicted_label)
+        min_index = np.argmin(distances)
+        predict_labels.append(label_data[min_index])
     return predict_labels
 
 def train_perceptron(training_data, label_data):
