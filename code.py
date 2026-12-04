@@ -9,7 +9,6 @@ import sys
 random.seed(0)
 
 wine_type = {'R': 0, 'W': 1}
-k = 7
 perceptron_weights = [np.zeros((1, 13)), np.zeros((1, 13)), np.zeros((1, 13))]
 perceptron_eta = 0.1
 pa_weights = [np.zeros((1, 13)), np.zeros((1, 13)), np.zeros((1, 13))]
@@ -47,8 +46,9 @@ def train_knn(training_data, label_data, test_data):
     predict_labels = []  
     for x_test in test_data:
         distances = np.sqrt(np.sum((training_data - x_test) ** 2, axis = 1))
-        min_index = np.argmin(distances)
-        predict_labels.append(label_data[min_index])
+        nearest_indices = np.argsort(distances)[:k]
+        nearest_labels = label_data[nearest_indices]
+        predicted_label = np.bincount(nearest_labels).argmax()
     return predict_labels
 
 def train_perceptron(training_data, label_data):
