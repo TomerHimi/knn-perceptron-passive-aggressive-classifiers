@@ -9,6 +9,7 @@ import sys
 random.seed(0)
 
 wine_type = {'R': 0, 'W': 1}
+k = 7
 perceptron_weights = [np.zeros((1, 13)), np.zeros((1, 13)), np.zeros((1, 13))]
 perceptron_eta = 0.1
 pa_weights = [np.zeros((1, 13)), np.zeros((1, 13)), np.zeros((1, 13))]
