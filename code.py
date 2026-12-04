@@ -50,6 +50,7 @@ def train_knn(training_data, label_data, test_data):
         nearest_indices = np.argsort(distances)[:k]
         nearest_labels = label_data[nearest_indices]
         predicted_label = np.bincount(nearest_labels).argmax()
+        predict_labels.append(predicted_label)
     return predict_labels
 
 def train_perceptron(training_data, label_data):
