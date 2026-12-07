@@ -1,8 +1,6 @@
-"""
-Created on Fri Nov 20 13:13:27 2020
-@author: Tomer Himi
+# Developed by Tomer Himi.
+# Copyright (c) 2020. All rights reserved.
 
-"""
 import numpy as np
 import random
 import sys
