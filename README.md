@@ -14,4 +14,4 @@ An implementation of three classification algorithms using NumPy, applied to a w
 
 ## Usage
 
-Run from the repository root, providing the training features file, training labels file, and test features file: `python main.py train_x.txt train_y.txt test_x.txt`. The script prints the predicted class for each test sample using all three classifiers.
+Run `python main.py train_x.txt train_y.txt test_x.txt`, providing the training features, training labels, and test features files. The script prints the predicted class for each test sample using all three classifiers.
