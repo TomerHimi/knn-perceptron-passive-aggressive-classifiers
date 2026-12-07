@@ -11,3 +11,8 @@ An implementation of three classification algorithms using Python and NumPy, app
 - Implementing a multiclass Perceptron with iterative weight updates over 100 epochs.
 - Implementing a multiclass Passive-Aggressive algorithm with adaptive weight updates.
 - Training the classifiers on labeled wine data, generating predictions for unseen test samples, and comparing their results.
+
+## Usage
+
+Run the script from the repository root with the training features, training labels, and test features: 'python code.py train_x.txt train_y.txt test_x.txt'.
+The script prints the predicted class for each test sample using all three classifiers.
