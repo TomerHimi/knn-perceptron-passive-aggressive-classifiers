@@ -10,7 +10,7 @@ An implementation of three classification algorithms using NumPy, applied to a w
 - Implementing nearest-neighbor classification using Euclidean distance.
 - Implementing a multiclass Perceptron with iterative weight updates over 100 epochs.
 - Implementing a multiclass Passive-Aggressive algorithm with adaptive weight updates.
-- Training the classifiers on labeled wine data, generating predictions for unseen test samples, and comparing their results.
+- Training the classifiers on labeled wine data and generating predictions for unseen test samples.
 
 ## Usage
 
