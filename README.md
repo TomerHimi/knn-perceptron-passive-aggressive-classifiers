@@ -2,7 +2,7 @@
 
 ## Overview
 
-An implementation of three classification algorithms using Python and NumPy, applied to a wine dataset. The project explores distance-based classification and multiclass linear classifiers through K-Nearest Neighbors (KNN), Perceptron, and Passive-Aggressive algorithms.
+An implementation of three classification algorithms using NumPy, applied to a wine dataset. The project explores distance-based classification and multiclass linear classifiers through K-Nearest Neighbors (KNN), Perceptron, and Passive-Aggressive algorithms.
 
 ## Methodology
 
