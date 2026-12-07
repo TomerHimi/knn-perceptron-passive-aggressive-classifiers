@@ -14,4 +14,4 @@ An implementation of three classification algorithms using Python and NumPy, app
 
 ## Usage
 
-Run from the repository root, providing the training features file, training labels file, and test features file: python code.py train_x.txt train_y.txt test_x.txt. The script prints the predicted class for each test sample using all three classifiers.
+Run from the repository root, providing the training features file, training labels file, and test features file: `python code.py train_x.txt train_y.txt test_x.txt`. The script prints the predicted class for each test sample using all three classifiers (KNN, Perceptron, and Passive-Aggressive).
